@@ -1,33 +1,37 @@
-import { useState } from 'react'
-
-
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
+    <div className="flex bg-[#f2f2f2]">
+      <div className="items-center  m-auto w-[90vw] max-w-96 p-6">
+        <img
+          className="w-full overflow-hidden rounded-xl"
+          src="/src/assets/images/drawers.jpg"
+          alt=""
+        />
+
+        <p className="text-[14px] leading-[150%]">Learning </p>
+
+        <p className="text-[14px] leading-[150%]">XPublished 21 Dec 2023 </p>
+
+        <p className="text-[24px] leading-[150%]">HTML & CSS foundations </p>
+
+        <p className="text-[16px] leading-[150%]">
+          These languages are the backbone of every website, defining structure,
+          content, and presentation.
         </p>
+        <div className="flex items-center gap-4">
+          <img src="/src/assets/images/image-avatar.webp" alt="" className="w-8 rounded-4xl" /> />
+          <p className="text-[14px] leading-[150%]">Greg Hooper</p>
+        </div>
+        <div className="attribution">
+          Challenge by{" "}
+          <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
+            Frontend Mentor
+          </a>
+          . Coded by <a href="#">Your Name Here</a>.
+        </div>
       </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    </div>
+  );
 }
 
-export default App
+export default App;
